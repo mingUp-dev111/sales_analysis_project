@@ -1,0 +1,9 @@
+fastapi==0.135.1
+uvicorn==0.36.0
+sqlalchemy==2.0.40
+pymysql==1.1.1
+psycopg2-binary==2.9.10
+pydantic==2.10.6
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+cryptography==44.0.0
