@@ -9,8 +9,8 @@ from typing import Optional
 
 
 class Settings(BaseSettings):
-    mysql_url: str = "mysql+pymysql://root:FJM%40fjm200017@localhost:3306/mingdaily"
-    psql_url: str = "postgresql://STL:stl123456@localhost:5432/postgres"
+    mysql_url: str
+    psql_url: str
     database_echo: bool = True
 
     class Config:
